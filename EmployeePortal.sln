@@ -1,11 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeePortal", "EmployeePortal\EmployeePortal.csproj", "{EC078B23-E197-4049-B59D-07E5265B5654}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeePortal.Tests", "EmployeePortal.Tests\EmployeePortal.Tests.csproj", "{42EF69F7-C985-494E-8E43-F26200104DA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthService", "AuthService\AuthService.csproj", "{D2AE6B18-7512-4901-8FE3-B6714F8B7465}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +23,10 @@ Global
 		{42EF69F7-C985-494E-8E43-F26200104DA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{42EF69F7-C985-494E-8E43-F26200104DA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{42EF69F7-C985-494E-8E43-F26200104DA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2AE6B18-7512-4901-8FE3-B6714F8B7465}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2AE6B18-7512-4901-8FE3-B6714F8B7465}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2AE6B18-7512-4901-8FE3-B6714F8B7465}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2AE6B18-7512-4901-8FE3-B6714F8B7465}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
